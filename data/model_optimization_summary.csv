@@ -1,0 +1,3 @@
+Model,Type,ROC_AUC
+Random Forest,Baseline,0.9319621447440997
+Random Forest,Tuned,0.9374052892849886
